@@ -1,0 +1,15 @@
+/workspaces/DotNetProject/MyApp/bin/Debug/net8.0/MyApp
+/workspaces/DotNetProject/MyApp/bin/Debug/net8.0/MyApp.deps.json
+/workspaces/DotNetProject/MyApp/bin/Debug/net8.0/MyApp.runtimeconfig.json
+/workspaces/DotNetProject/MyApp/bin/Debug/net8.0/MyApp.dll
+/workspaces/DotNetProject/MyApp/bin/Debug/net8.0/MyApp.pdb
+/workspaces/DotNetProject/MyApp/obj/Debug/net8.0/MyApp.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/DotNetProject/MyApp/obj/Debug/net8.0/MyApp.AssemblyInfoInputs.cache
+/workspaces/DotNetProject/MyApp/obj/Debug/net8.0/MyApp.AssemblyInfo.cs
+/workspaces/DotNetProject/MyApp/obj/Debug/net8.0/MyApp.csproj.CoreCompileInputs.cache
+/workspaces/DotNetProject/MyApp/obj/Debug/net8.0/MyApp.sourcelink.json
+/workspaces/DotNetProject/MyApp/obj/Debug/net8.0/MyApp.dll
+/workspaces/DotNetProject/MyApp/obj/Debug/net8.0/refint/MyApp.dll
+/workspaces/DotNetProject/MyApp/obj/Debug/net8.0/MyApp.pdb
+/workspaces/DotNetProject/MyApp/obj/Debug/net8.0/MyApp.genruntimeconfig.cache
+/workspaces/DotNetProject/MyApp/obj/Debug/net8.0/ref/MyApp.dll
